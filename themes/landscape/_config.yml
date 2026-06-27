@@ -4,6 +4,7 @@
 # Navigation menu
 menu:
   Home: /
+  About: /about
   Archives: /archives
 # RSS link
 rss: /atom.xml
@@ -15,9 +16,17 @@ subtitle:
 # Each name must correspond to the icon name of Fork Awesome
 # https://forkaweso.me/Fork-Awesome/icons/
 links:
-#  github: https://github.com/your_github_account
-#  twitter: https://twitter.com/your_twitter_account
-#  telegram: https://t.me/your_telegram_account
+  github: https://github.com/hstkkkk
+
+# Profile widget settings
+profile:
+  avatar: /images/avatar.png
+  name: Yuanmou Ju
+  school: Software Institute, NJU
+  major: B.Sc. Software Engineering
+  year: Junior
+  github: https://github.com/hstkkkk
+  email: 2460636513@qq.com
 
 # ===============
 # Content
@@ -44,6 +53,7 @@ copyright:
 sidebar: right
 # Widgets displaying in sidebar
 widgets:
+- profile
 - category
 - tag
 - tagcloud
