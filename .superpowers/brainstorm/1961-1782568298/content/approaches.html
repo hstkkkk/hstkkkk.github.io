@@ -1,0 +1,40 @@
+<h2>个人信息展示方案对比</h2>
+<p class="subtitle">三种不同的实现路径，各有侧重</p>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>原生方案 — Hexo 页面 + 主题微调</h3>
+      <p>用 Hexo 内置的 <code>hexo new page about</code> 创建关于页面，在 landscape 主题配置中启用侧边栏作者卡片。改动最小，维护最简单。</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>代码量最少</li><li>完全兼容 Hexo 工作流</li><li>后续维护简单</li></ul></div>
+        <div class="cons"><h4>缺点</h4><ul><li>landscape 主题设计较朴素</li><li>自定义空间有限</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>定制方案 — 自定义布局 + 独立样式</h3>
+      <p>在 landscape 主题基础上，覆盖/扩展侧边栏和关于页面，加入现代化 CSS 样式和头像展示。既有主题框架，又有定制设计。</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>设计自由度高</li><li>保留 Hexo 生态</li><li>可以做出比较精致的页面</li></ul></div>
+        <div class="cons"><h4>缺点</h4><ul><li>需要写一些 CSS/HTML</li><li>主题升级可能产生冲突</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>换主题方案 — 换用现代主题</h3>
+      <p>换用一个更现代、自带作者信息模块的 Hexo 主题（如 NexT、Butterfly、Fluid）。开箱即用，设计精美。</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>优点</h4><ul><li>颜值高、功能丰富</li><li>自带侧边栏作者卡片</li><li>社区支持好</li></ul></div>
+        <div class="cons"><h4>缺点</h4><ul><li>需要迁移配置</li><li>学习新主题的配置方式</li><li>可能功能过多</li></ul></div>
+      </div>
+    </div>
+  </div>
+</div>

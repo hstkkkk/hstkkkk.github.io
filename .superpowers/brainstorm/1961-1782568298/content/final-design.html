@@ -1,0 +1,69 @@
+<h2>✅ 最终设计方案</h2>
+<p class="subtitle">English · Full Card · GitHub + Email</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">Sidebar Profile Card</div>
+    <div class="mockup-body">
+      <div style="background:#fff;border:1px solid #e0e0e0;border-radius:8px;padding:24px;text-align:center;">
+        <div style="width:80px;height:80px;border-radius:50%;background:#e8f0fe;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:32px;">👤</div>
+        <div style="font-weight:bold;font-size:16px;">Yuanmou Ju</div>
+        <div style="color:#666;font-size:13px;margin-top:4px;">Software Institute, NJU</div>
+        <div style="color:#999;font-size:12px;margin-top:2px;">B.Sc. Software Engineering</div>
+        <div style="background:#f5f5f5;padding:6px 0;border-radius:6px;margin-top:8px;font-size:11px;color:#888;">Junior · Class of 2027</div>
+        <div style="margin-top:12px;display:flex;gap:8px;justify-content:center;">
+          <span style="background:#f0f0f0;padding:4px 12px;border-radius:12px;font-size:11px;">🐙 GitHub</span>
+          <span style="background:#f0f0f0;padding:4px 12px;border-radius:12px;font-size:11px;">✉️ Email</span>
+        </div>
+      </div>
+      <p style="color:#888;font-size:12px;margin-top:12px;text-align:center;">放置在 sidebar 最顶部，其他 widget（分类、标签等）在下方</p>
+    </div>
+  </div>
+
+  <div class="mockup">
+    <div class="mockup-header">About Page (/about)</div>
+    <div class="mockup-body">
+      <div style="text-align:center;padding:32px 20px;">
+        <div style="width:100px;height:100px;border-radius:50%;background:#e8f0fe;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:40px;">👤</div>
+        <h2 style="margin:0 0 8px;font-size:24px;">Yuanmou Ju</h2>
+        <p style="color:#666;font-size:15px;margin:4px 0;">Software Institute, Nanjing University</p>
+        <p style="color:#999;font-size:14px;margin:4px 0;">B.Sc. Software Engineering · Junior Year</p>
+        <div style="margin-top:20px;display:flex;gap:12px;justify-content:center;">
+          <span style="background:#f5f5f5;padding:8px 20px;border-radius:20px;font-size:13px;">🐙 GitHub</span>
+          <span style="background:#f5f5f5;padding:8px 20px;border-radius:20px;font-size:13px;">✉️ Email</span>
+        </div>
+      </div>
+      <p style="color:#888;font-size:12px;margin-top:12px;text-align:center;">独立页面，通过导航栏 "About" 进入</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>Tech Spec</h3>
+  <table style="width:100%;border-collapse:collapse;">
+    <tr style="border-bottom:1px solid #eee;">
+      <td style="padding:8px 12px;font-weight:bold;width:80px;">Step 1</td>
+      <td style="padding:8px 12px;">Update <code>_config.yml</code> — title, subtitle, author, language → <code>en</code></td>
+    </tr>
+    <tr style="border-bottom:1px solid #eee;">
+      <td style="padding:8px 12px;font-weight:bold;">Step 2</td>
+      <td style="padding:8px 12px;">Copy landscape theme local → add <code>_widget/profile.ejs</code> widget</td>
+    </tr>
+    <tr style="border-bottom:1px solid #eee;">
+      <td style="padding:8px 12px;font-weight:bold;">Step 3</td>
+      <td style="padding:8px 12px;">Update theme config — add <code>profile</code> to widgets list, configure nav</td>
+    </tr>
+    <tr style="border-bottom:1px solid #eee;">
+      <td style="padding:8px 12px;font-weight:bold;">Step 4</td>
+      <td style="padding:8px 12px;">Create <code>source/about/index.md</code> — about page with HTML layout</td>
+    </tr>
+    <tr>
+      <td style="padding:8px 12px;font-weight:bold;">Step 5</td>
+      <td style="padding:8px 12px;">Add your real photo to <code>source/images/avatar.jpg</code></td>
+    </tr>
+  </table>
+</div>
+
+<div class="section" style="text-align:center;">
+  <p class="subtitle">Sidebar: profile card on top → widgets below<br>Nav: Home | Archives | About</p>
+</div>
