@@ -2,6 +2,11 @@
 <html>
 <%- partial('_partial/head') %>
 <body>
+<% if (page.layout === 'photography') { %>
+  <%- body %>
+  <%- partial('_partial/after-footer') %>
+  <%- js('js/photography') %>
+<% } else { %>
   <div id="container">
     <div id="wrap">
       <%- partial('_partial/header', null, {cache: !config.relative_link}) %>
@@ -16,5 +21,6 @@
     <%- partial('_partial/mobile-nav', null, {cache: !config.relative_link}) %>
     <%- partial('_partial/after-footer') %>
   </div>
+<% } %>
 </body>
 </html>

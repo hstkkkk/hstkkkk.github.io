@@ -1,0 +1,34 @@
+<% const photos = site.data.photos; %>
+<div class="photo-page" id="top" lang="en">
+  <header class="photo-masthead">
+    <a class="photo-author" href="<%= url_for('/') %>"><%= config.author %></a>
+    <nav aria-label="Main">
+      <% for (const [name, path] of Object.entries(theme.menu)) { %>
+        <a href="<%= url_for(path) %>"<% if (path === '/photography/') { %> aria-current="page"<% } %>><%= name %></a>
+      <% } %>
+    </nav>
+  </header>
+  <main>
+    <div class="photo-heading">
+      <h1>Photography<sup aria-live="polite"><%= photos.length %></sup></h1>
+      <div class="photo-filters" role="group" aria-label="Filter photographs" hidden>
+        <% for (const name of ['All', 'Mountains', 'Water', 'Forest', 'City']) { %>
+          <button type="button" aria-pressed="<%= name === 'All' %>"><%= name %></button>
+        <% } %>
+      </div>
+    </div>
+    <div class="photo-grid">
+      <% photos.forEach((photo, i) => { %>
+        <a href="<%= url_for('/images/photos/' + photo.id + '.webp') %>"
+           data-fancybox="photos" data-type="image" data-category="<%= photo.category %>"
+           style="--ratio: <%= (photo.width / photo.height).toFixed(5) %>">
+          <%- partial('_partial/photograph', { photo, eager: i < 3 }) %>
+        </a>
+      <% }) %>
+    </div>
+  </main>
+  <footer class="photo-footer">
+    <span>© <%= config.author %></span>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</div>

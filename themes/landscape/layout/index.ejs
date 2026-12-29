@@ -1,1 +1,16 @@
+<% if (page.current === 1 && site.data.photos && site.data.photos.length) { %>
+  <a class="photo-preview" href="<%= url_for('/photography/') %>">
+    <div class="photo-preview-heading">
+      <h2>Photography</h2>
+      <span>View all <%= site.data.photos.length %> <span aria-hidden="true">→</span></span>
+    </div>
+    <div class="photo-preview-images">
+      <% for (const photo of site.data.photos.slice(0,3)) { %>
+        <span style="flex: <%= (photo.width / photo.height).toFixed(5) %>">
+          <%- partial('_partial/photograph', { photo, eager: true }) %>
+        </span>
+      <% } %>
+    </div>
+  </a>
+<% } %>
 <%- partial('_partial/archive', {expand: true, index: true}) %>
